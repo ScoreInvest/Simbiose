@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notificações Slack</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Central de notificações</h1>
+        <p>Envie notificações personalizadas diretamente para o Slack.</p>
+    </header>
+
+    <main>
+
+        {% if success %}
+            <p>{{ success }}</p>
+        {% endif %}
+
+        <section>
+            <h2>Nova notificação</h2>
+
+            <form method="post">
+
+                <fieldset>
+                    <legend>Informações da notificação</legend>
+
+                    <p>
+                        <label for="title">Título:</label><br>
+                        <input
+                            type="text"
+                            name="title"
+                            id="title"
+                            placeholder="Ex: Sistema atualizado"
+                            value="{{ title or '' }}"
+                            required
+                        >
+                    </p>
+
+                    <p>
+                        <label for="subject">Assunto:</label><br>
+
+                        <select name="subject" id="subject" required>
+                            <option value="">Selecione um assunto</option>
+                            <option value="Sistema">Sistema</option>
+                            <option value="Aviso">Aviso</option>
+                            <option value="Erro">Erro</option>
+                            <option value="Atualização">Atualização</option>
+                            <option value="Segurança">Segurança</option>
+                            <option value="Informativo">Informativo</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="message">Mensagem:</label><br>
+                        <textarea
+                            name="message"
+                            id="message"
+                            rows="8"
+                            placeholder="Digite o conteúdo da notificação..."
+                            required
+                        ></textarea>
+                    </p>
+
+                </fieldset>
+
+                <p>
+                    <button type="submit">Enviar notificação</button>
+                </p>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <hr>
+        <p>Sistema de notificações integrado ao Slack</p>
+    </footer>
+
+</body>
+</html>
