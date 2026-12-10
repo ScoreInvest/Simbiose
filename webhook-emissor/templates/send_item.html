@@ -5,6 +5,80 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Notificações Slack</title>
+    <style>
+    * { box-sizing: border-box; }
+
+    body {
+        margin: 0;
+        padding: 32px 16px;
+        background: #0b0f10;
+        color: #f1f5f4;
+        font: 16px/1.5 system-ui, sans-serif;
+        color-scheme: dark;
+    }
+
+    header, main, footer {
+        max-width: 680px;
+        margin-inline: auto;
+    }
+
+    header p, footer { color: #aebdb9; }
+
+    main section {
+        padding: clamp(16px, 4vw, 28px);
+        background: #121a1c;
+        border: 1px solid #293638;
+        border-radius: 12px;
+    }
+
+    h1, h2 { margin-top: 0; }
+
+    fieldset {
+        min-width: 0;
+        margin: 0;
+        padding: 0;
+        border: 0;
+    }
+
+    legend {
+        padding: 0;
+        color: #aebdb9;
+    }
+
+    label { font-weight: 600; }
+
+    input, select, textarea {
+        width: 100%;
+        margin-top: 6px;
+        padding: 10px 12px;
+        border: 1px solid #425453;
+        border-radius: 6px;
+        background: #0b0f10;
+        color: inherit;
+        font: inherit;
+    }
+
+    textarea { resize: vertical; }
+
+    button {
+        padding: 12px 18px;
+        border: 0;
+        border-radius: 6px;
+        background: #48d597;
+        color: #0b2118;
+        font: inherit;
+        font-weight: 700;
+        cursor: pointer;
+    }
+
+    :focus-visible {
+        outline: 2px solid #48d597;
+        outline-offset: 3px;
+    }
+
+    footer { margin-top: 24px; }
+    footer hr { border: 0; border-top: 1px solid #293638; }
+</style>
 </head>
 
 <body>
